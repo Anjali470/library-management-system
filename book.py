@@ -42,3 +42,6 @@ class Book:
 
     def display_info(self):
         print(self)
+
+    def increase_copies(self):
+        self.__copies_available += 1
